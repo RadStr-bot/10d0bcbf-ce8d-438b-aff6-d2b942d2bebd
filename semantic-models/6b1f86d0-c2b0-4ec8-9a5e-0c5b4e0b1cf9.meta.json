@@ -1,0 +1,15 @@
+{
+  "iri": "6b1f86d0-c2b0-4ec8-9a5e-0c5b4e0b1cf9",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {},
+  "metadata": {
+    "creationDate": "2025-08-31T12:49:40.286Z",
+    "modificationDate": "2025-08-31T12:49:40.445Z"
+  },
+  "_version": 1,
+  "_exportVersion": 1,
+  "_exportedAt": "2025-08-31T12:50:15.512Z",
+  "_exportedBy": "http://localhost:3100"
+}
